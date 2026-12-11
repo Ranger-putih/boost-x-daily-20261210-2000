@@ -1,5 +1,11 @@
 # boost-x-daily-20261210-2000 entry
 
+[![make.fun · boost-x-daily-20261210-2000](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261210-2000/Ranger-putih/boost-x-daily-20261210-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261210-2000/Ranger-putih/boost-x-daily-20261210-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+
+Bounty page: https://make.fun/bounty/boost-x-daily-20261210-2000
+
 Four quote posts from the public X account @RangerPutihsr12, each quoting a
 different @makefunai post from this bounty's pool, posted on Friday
 11 December 2026 between 08:01 and 09:00 WIB (inside the bounty window).
